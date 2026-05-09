@@ -1,0 +1,105 @@
+{
+  "query": "small team fast revenue SaaS products indie hackers AI builders developer tools",
+  "candidates": [
+    {
+      "name": "TypingMind",
+      "slug": "typingmind",
+      "one_line_description": "A better web UI for ChatGPT and other AI models with folders, search, prompt libraries, plugins, and bring-your-own-key workflows.",
+      "why_candidate": "Strong fit: solo founder Tony Dinh launched quickly after the ChatGPT API release and publicly reported fast early revenue traction. It is a clear example of riding a platform shift, packaging missing workflow features around a new API, and using founder-led distribution on X/Product Hunt.",
+      "likely_category": "AI productivity SaaS",
+      "likely_patterns": [
+        "platform-shift timing",
+        "better UX wrapper around fast-growing API",
+        "solo-founder launch",
+        "founder-led Twitter distribution",
+        "one-time plus recurring pricing"
+      ],
+      "search_queries": [
+        "TypingMind Tony Dinh $22K 7 days ChatGPT UI",
+        "TypingMind solo founder revenue MRR",
+        "TypingMind Indie Hackers Tony Dinh ChatGPT API",
+        "TypingMind Product Hunt launch"
+      ]
+    },
+    {
+      "name": "Bannerbear",
+      "slug": "bannerbear",
+      "one_line_description": "An API and no-code tool for automatically generating images, social media visuals, banners, and videos from templates.",
+      "why_candidate": "Strong fit: started by indie hacker Jon Yongfook as a solo bootstrapped SaaS, with public milestone posts around $1K, $10K, $20K, and later higher MRR. It teaches a repeatable pattern for developers: turn a repetitive creative workflow into an API product, then grow with tutorials, templates, use cases, and transparent build-in-public updates.",
+      "likely_category": "developer API / creative automation SaaS",
+      "likely_patterns": [
+        "API-first SaaS",
+        "niche workflow automation",
+        "tutorial-led SEO",
+        "open startup metrics",
+        "template marketplace as acquisition"
+      ],
+      "search_queries": [
+        "Bannerbear Jon Yongfook $10K MRR",
+        "Bannerbear open startup revenue",
+        "Bannerbear Indie Hackers $6000 MRR",
+        "Bannerbear journey to 10k MRR"
+      ]
+    },
+    {
+      "name": "Tally",
+      "slug": "tally",
+      "one_line_description": "A simple, Notion-like form builder with unlimited free forms, payments, conditional logic, and integrations.",
+      "why_candidate": "Strong fit: Tally was bootstrapped by founders Marie Martens and Filip Minev, started as a tiny team, and publicly shared growth milestones from early users to tens of thousands in MRR and later multi-million ARR. It is useful for indie hackers because it shows how to enter a crowded market by making the free tier dramatically more generous and the product experience simpler than incumbents.",
+      "likely_category": "no-code SaaS / form builder",
+      "likely_patterns": [
+        "generous free tier",
+        "incumbent unbundling",
+        "product-led growth",
+        "watermark/referral loop",
+        "build in public"
+      ],
+      "search_queries": [
+        "Tally forms bootstrapped $60K MRR team of 4",
+        "Tally year 1 11K users $5K MRR",
+        "Tally bootstrapped form builder founders Marie Filip",
+        "Tally $2M ARR bootstrapped team of 5"
+      ]
+    },
+    {
+      "name": "Plausible Analytics",
+      "slug": "plausible-analytics",
+      "one_line_description": "A lightweight, privacy-friendly, open-source alternative to Google Analytics offered as hosted SaaS or self-hosted software.",
+      "why_candidate": "Strong fit: Plausible was self-funded, bootstrapped, and intentionally small while reaching public SaaS revenue milestones. It teaches a durable developer-tool pattern: open-source the product, position against a disliked incumbent, focus on privacy and simplicity, and convert a developer/community audience into hosted SaaS customers.",
+      "likely_category": "open-source analytics SaaS",
+      "likely_patterns": [
+        "open-source as distribution",
+        "privacy-first positioning",
+        "simple alternative to complex incumbent",
+        "hosted SaaS for open-source product",
+        "content and word-of-mouth growth"
+      ],
+      "search_queries": [
+        "Plausible Analytics $1M ARR bootstrapped team of four",
+        "Plausible open source SaaS revenue",
+        "Plausible Analytics Indie Hackers growth",
+        "Plausible privacy friendly Google Analytics alternative"
+      ]
+    },
+    {
+      "name": "Langfuse",
+      "slug": "langfuse",
+      "one_line_description": "An open-source LLM engineering platform for tracing, observability, prompt management, evaluations, and analytics for AI applications.",
+      "why_candidate": "Strong fit for AI builders and CS students: Langfuse started as a small founding team building infrastructure for LLM apps and gained visible developer traction through open source, GitHub adoption, integrations, and a hosted cloud model. It teaches a repeatable AI dev-tool pattern: solve a new pain created by LLM apps, make instrumentation easy, win developer trust with open source, and monetize the managed version.",
+      "likely_category": "AI developer infrastructure / LLM observability",
+      "likely_patterns": [
+        "open-source developer tool",
+        "LLM platform shift",
+        "one-line integration",
+        "self-hosted plus cloud SaaS",
+        "community-led adoption"
+      ],
+      "search_queries": [
+        "Langfuse open source LLM observability founders",
+        "Langfuse GitHub stars YC W23 LLM observability",
+        "Langfuse seed round open source observability LLM apps",
+        "Langfuse prompt management evaluations tracing"
+      ]
+    }
+  ]
+}
