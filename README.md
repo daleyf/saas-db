@@ -1,15 +1,32 @@
 # SaaS DB
 
-CLI-first startup pattern research pipeline.
+Startup Pattern Database: a CLI-verified research pipeline plus a local Next.js app for browsing startup/product case studies and generating buildable ideas.
 
 ## Setup
 
 ```bash
 python3 -m pip install -r requirements.txt
+npm install
 cp .env.example .env
 ```
 
 Add `OPENAI_API_KEY` to `.env`. The `.env` file is ignored by git.
+
+## App
+
+```bash
+npm run dev
+```
+
+Open `http://localhost:3000`.
+
+Useful checks:
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
 
 ## CLI
 
